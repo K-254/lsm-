@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<item type="id" name="SearchBox">false</item>
+<item type="id" name="ScrollHistory">false</item>
+<item type="id" name="HistoryResults">false</item>
+<item type="id" name="webViewHymnal">false</item>
+<item type="id" name="toolbar">false</item>
+<item type="id" name="imageButton1">false</item>
+<item type="id" name="imagePlaymel">false</item>
+<item type="id" name="imageButton2">false</item>
+<item type="id" name="button1">false</item>
+<item type="id" name="editTextSearch">false</item>
+<item type="id" name="Rellay">false</item>
+<item type="id" name="itemhistoryclear">false</item>
+<item type="id" name="itemhistory">false</item>
+<item type="id" name="itemshare">false</item>
+<item type="id" name="itemsearch">false</item>
+<item type="id" name="action_TextSearch">false</item>
+</resources>
